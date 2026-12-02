@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Bringing causal intelligence to generative AI through scientific causal discovery, formal causal computation and transparent decision support.">
+  <meta name="description" content="An independent research project exploring how formal causal methods can complement generative AI.">
   <meta name="theme-color" content="#f8f9f5">
-  <title>mira Causal AI | Bringing causal intelligence to generative AI</title>
+  <title>mira Causal AI | Causal reasoning with generative AI</title>
   <link rel="canonical" href="https://ftamas77.github.io/mira-causal-ai-site/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="mira Causal AI">
-  <meta property="og:title" content="Bringing causal intelligence to generative AI | mira Causal AI">
-  <meta property="og:description" content="Bringing causal intelligence to generative AI through scientific causal discovery, formal causal computation and transparent decision support.">
+  <meta property="og:title" content="Causal reasoning with generative AI | mira Causal AI">
+  <meta property="og:description" content="An independent research project exploring how formal causal methods can complement generative AI.">
   <meta property="og:url" content="https://ftamas77.github.io/mira-causal-ai-site/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="style.css?v=20261126d">
+  <link rel="stylesheet" href="style.css?v=20261202a">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body class="homepage">
@@ -25,7 +25,7 @@
   <a href="./#research">Approach</a>
   <a href="./#example">Examples</a>
   <a href="benchmark.html">Benchmark</a>
-  <a href="./#research-directions">Research</a>
+  <a href="./#releases">Versions</a>
   <a href="./#publications">Publications</a>
   <a href="https://github.com/FTamas77/mira-causal-ai-site/issues/new">Contact</a>
 </nav>
@@ -35,10 +35,10 @@
 <section class="hero-section product-hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <h1>Bringing causal intelligence to generative AI</h1>
-      <p class="hero-lead">mira combines generative AI with formal causal methods to investigate complex systems and evaluate interventions.</p>
-      <p class="hero-context">Scientific causal computation integrated with ChatGPT through a language-model-independent backend.</p>
-      <div class="button-row"><a class="btn btn-primary" href="demo.html#what-if">Explore the example</a><a class="btn btn-ghost" href="#research">How it works</a></div>
+      <h1>Causal reasoning with generative AI</h1>
+      <p class="hero-lead">mira explores how formal causal methods can complement generative AI in research and decision analysis.</p>
+      <p class="hero-context">A ChatGPT app connects to a separate, language-model-independent backend for causal discovery and model-based intervention analysis.</p>
+      <div class="button-row"><a class="btn btn-primary" href="https://chatgpt.com/plugins/plugin_asdk_app_6af9a62e68408191bdddfba375a1ba12">Open in ChatGPT</a><a class="btn btn-ghost" href="demo.html#what-if">Explore an example</a></div><p class="release-inline">Current release: <a href="#releases">0.4.0</a></p>
     </div>
     <div class="hero-simulation" aria-label="Illustrative industrial cooling what-if comparison">
       <div class="sim-preview-head"><span>Industrial cooling · synthetic example</span></div>
@@ -56,6 +56,13 @@
     </div>
   </div>
 </section>
+<section class="section-block release-section" id="releases"><div class="container">
+  <div class="section-heading"><div><h2>Versions</h2></div><p class="section-aside">The public app and experimental development features are separate.</p></div>
+  <div class="release-grid">
+    <article><p class="release-label">Current release</p><h3>0.4.0</h3><p>Published on 1 December 2026 after ChatGPT app review. Supports causal graph validation, time-series causal discovery and evaluation of interventions on supplied structural causal models. Computation is stateless.</p><a href="https://chatgpt.com/plugins/plugin_asdk_app_6af9a62e68408191bdddfba375a1ba12">Open in ChatGPT</a></article>
+    <article><p class="release-label">Next release · in development</p><h3>0.5.0</h3><p>Planned scope: authenticated persistent investigations, evidence provenance, revision history and ordinal assessments of causal evidence support. The separate 0.5.0-dev component has been tested with synthetic examples. These features are not included in the public app; no release date is set.</p><a href="investigations.html">Persistent investigations</a> · <a href="certainty.html">Evidence support</a></article>
+  </div>
+</div></section>
 <section class="section-block product-approach" id="research">
   <div class="container">
     <div class="section-heading"><div><h2>The approach</h2></div><p class="section-aside">The AI agent gathers and interprets information. A separate scientific backend performs causal computations under explicit assumptions.</p></div>
@@ -80,25 +87,13 @@
 <section class="section-block" id="research-directions">
   <div class="container research-direction-layout">
     <h2>Causal uncertainty</h2>
-    <div><p>Intervention estimates depend on causal structure, parameters and assumptions. Our development experiment tracks ordinal evidence support, provenance, validation and contradictions through revisioned causal investigations.</p><p>Quantifying uncertainty across alternative causal structures, parameter sensitivity and robust intervention decisions remain open research directions. <a href="certainty.html">Explore the certainty and provenance experiment.</a></p></div>
+    <div><p>Intervention estimates depend on causal structure, parameters and assumptions. A development experiment explores ordinal evidence support, provenance, validation and contradictions through revisioned causal investigations.</p><p>Quantifying uncertainty across alternative causal structures, parameter sensitivity and robust intervention decisions remain open research directions. <a href="certainty.html">Explore the certainty and provenance experiment.</a></p></div>
   </div>
 </section>
-<section class="section-block founder-section" id="expertise">
-  <div class="container founder-layout">
-    <div>
-      <h2>Research and engineering</h2>
-      <p class="section-lead">The project builds on research in causal AI and experience in industrial software engineering.</p>
-    </div>
-    <div class="founder-profile">
-      <div class="founder-profile-head">
-        <div class="founder-monogram" aria-hidden="true">TF</div>
-        <div><span class="small-caps">Researcher and software engineer</span><h3>Dr. Tamas Fekete</h3></div>
-      </div>
-      <p>PhD in Information Systems and Management and postdoctoral research at Constructor University Bremen. Member of the Data-Driven Industrial Systems (DIS) Research Group. Senior Software Engineer at evosoft (a Siemens company), with approximately 15 years of industrial software engineering experience.</p>
-      <p>Research in causal AI, explainable AI and industrial decision support. Three peer-reviewed Q1 journal publications with Prof. Hendro Wicaksono and other academic collaborators.</p>
-    </div>
-  </div>
-</section>
+<section class="section-block" id="expertise"><div class="container research-direction-layout">
+    <h2>Research background</h2>
+    <div><p>mira is an independent research and engineering project developed by Tamas Fekete. It builds on doctoral and postdoctoral research at Constructor University Bremen and experience in industrial software engineering.</p><p>The research builds on joint work with Prof. Hendro Wicaksono and other academic collaborators. Selected publications are listed below.</p></div>
+</div></section>
 <section class="section-block publications-band" id="publications" aria-labelledby="publications-title">
   <div class="container">
     <div class="section-heading">
@@ -107,7 +102,7 @@
     </div>
     <div class="publications-grid">
       <article class="publication-card">
-        <div class="publication-meta"><span class="publication-tier">Q1 journal</span><span>2026 · Manufacturing</span></div>
+        <div class="publication-meta"><span>2026 · Manufacturing</span></div>
         <h3>A comprehensive causal AI framework for analysing factors affecting energy consumption and costs in customised manufacturing</h3>
         <p class="publication-authors">Tamas Fekete · Isabella Marquez Petrone · Hendro Wicaksono</p>
         <p class="publication-journal"><cite>International Journal of Production Research</cite>, 64(7), 2531–2568</p>
@@ -115,7 +110,7 @@
         <a class="publication-link" href="https://doi.org/10.1080/00207543.2025.2580541" target="_blank" rel="noopener noreferrer">Publisher / DOI</a>
       </article>
       <article class="publication-card">
-        <div class="publication-meta"><span class="publication-tier">Q1 journal</span><span>2026 · Transportation</span></div>
+        <div class="publication-meta"><span>2026 · Transportation</span></div>
         <h3>Ontology-guided causal discovery and inference for reducing CO₂ emissions in transportation</h3>
         <p class="publication-authors">Tamas Fekete · Hendro Wicaksono</p>
         <p class="publication-journal"><cite>International Journal of Sustainable Transportation</cite>, 20(5), 458–478</p>
@@ -123,7 +118,7 @@
         <a class="publication-link" href="https://doi.org/10.1080/15568318.2025.2588608" target="_blank" rel="noopener noreferrer">Publisher / DOI</a>
       </article>
       <article class="publication-card">
-        <div class="publication-meta"><span class="publication-tier">Q1 journal</span><span>2025 · Urban mobility</span></div>
+        <div class="publication-meta"><span>2025 · Urban mobility</span></div>
         <h3>Leveraging causal AI to uncover the dynamics in sustainable urban transport: A bike sharing time-series study</h3>
         <p class="publication-authors">Tamas Fekete · Girum Mengistu · Hendro Wicaksono</p>
         <p class="publication-journal"><cite>Sustainable Cities and Society</cite>, 122, 106240</p>
@@ -134,13 +129,13 @@
 </div>
 </section>
 <section class="section-block last-section product-contact">
-  <div class="container closing-grid"><div><h2>Collaboration</h2><p>We welcome research collaborations, feasibility studies and joint industrial proof-of-concept projects in causal AI.</p></div><a class="btn btn-ghost" href="https://github.com/FTamas77/mira-causal-ai-site/issues/new">Contact</a></div>
+  <div class="container closing-grid"><div><h2>Collaboration</h2><p>Research questions, feedback and collaboration ideas are welcome.</p></div><a class="btn btn-ghost" href="https://github.com/FTamas77/mira-causal-ai-site/issues/new">Contact</a></div>
 </section>
 </main>
   <footer class="site-footer">
   <div class="container footer-main">
-    <div><a class="footer-brand" href="./">mira<span>.</span> <small>CAUSAL AI</small></a><p>Bringing causal intelligence to generative AI.</p></div>
-    <div class="footer-links"><span class="footer-label">Explore</span><a href="./#research">Approach</a><a href="demo.html#what-if">Industrial cooling</a><a href="investigations.html">Persistent investigations</a><a href="benchmark.html">Benchmark</a><a href="./#publications">Publications</a><a href="./#research-directions">Research directions</a><a href="./#expertise">Research background</a></div>
+    <div><a class="footer-brand" href="./">mira<span>.</span> <small>CAUSAL AI</small></a><p>Causal reasoning with generative AI.</p></div>
+    <div class="footer-links"><span class="footer-label">Explore</span><a href="https://chatgpt.com/plugins/plugin_asdk_app_6af9a62e68408191bdddfba375a1ba12">ChatGPT app</a><a href="./#releases">Versions</a><a href="./#research">Approach</a><a href="demo.html#what-if">Industrial cooling</a><a href="investigations.html">Persistent investigations</a><a href="benchmark.html">Benchmark</a><a href="./#publications">Publications</a><a href="./#research-directions">Research directions</a><a href="./#expertise">Research background</a></div>
     <div class="footer-links"><span class="footer-label">Information</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
   </div>
   <div class="container footer-bottom"><span>mira Causal AI</span><span>Research &amp; Engineering</span></div>

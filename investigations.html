@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#f8f9f5">
 <title>Persistent Causal Investigations | mira Causal AI development preview</title>
 <link rel="canonical" href="https://ftamas77.github.io/mira-causal-ai-site/investigations.html">
-<link rel="stylesheet" href="style.css?v=20261126b"><link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css?v=20261202a"><link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head><body class="subpage">
 <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -15,7 +15,7 @@
   <a href="./#research">Approach</a>
   <a href="./#example">Examples</a>
   <a href="benchmark.html">Benchmark</a>
-  <a href="./#research-directions">Research</a>
+  <a href="./#releases">Versions</a>
   <a href="./#publications">Publications</a>
   <a href="https://github.com/FTamas77/mira-causal-ai-site/issues/new">Contact</a>
 </nav>
@@ -24,7 +24,7 @@
   
 <main id="main">
 <section class="bench-hero"><div class="container bench-hero-inner">
-<div><p class="eyebrow">Research / development experiment</p><h1>Persistent causal investigations</h1><p class="hero-lead">Continue evidence-based causal investigations across independent AI conversations, retaining structured evidence, provenance and revisions.</p><p class="body-muted">A live local-development demonstration, performed on November 25, 2026 with synthetic logistics data. This research preview is separate from the submitted v0.4.0 release; it is not a released or publicly accessible investigation service.</p><div class="button-row"><a class="btn btn-primary" href="#results">Explore the results</a><a class="btn btn-ghost" href="#protocol">Test protocol</a></div></div>
+<div><p class="eyebrow">Research / development experiment</p><h1>Persistent causal investigations</h1><p class="hero-lead">Continue evidence-based causal investigations across independent AI conversations, retaining structured evidence, provenance and revisions.</p><p class="body-muted">A live local-development demonstration, performed on November 25, 2026 with synthetic logistics data. This development experiment is separate from the public 0.4.0 app and is not publicly available.</p><div class="button-row"><a class="btn btn-primary" href="#results">Explore the results</a><a class="btn btn-ghost" href="#protocol">Test protocol</a></div></div>
 <div class="hero-proof"><div class="proof-eyebrow">Functional checks completed</div><div class="giant">4<span> / 4</span></div><p class="proof-caption">All four planned functional checks completed successfully, including retrieval in independent conversations and continuation of the same investigation.</p><div class="proof-mini"><div><b>3</b><span>Conversations</span></div><div><b>2</b><span>Evidence entries retained</span></div><div><b>2</b><span>Final revision</span></div></div><p class="bench-note">Author-run development demonstration based on actual client-reported tool results, not an independent audit or a reliability statistic.</p></div>
 </div></section>
 <section class="bench-block" id="results"><div class="container">
@@ -46,11 +46,11 @@
 <details class="bench-details"><summary>Prompt sequence and test inputs</summary><ol><li>In a new chat, create “Synthetic logistics pilot” with a fresh idempotency key. Append rain_mm = 12.5, source_type assumption, source_ref “Synthetic owner-provided pilot value” using the returned ID and revision. Read the record.</li><li>In another chat, explicitly select the app, list investigations and retrieve “Synthetic logistics pilot” by title. Report the actual ID, revision and evidence without using chat history.</li><li>In the same chat, explicitly select the app again. Append traffic_delay_min = 18, source_type assumption, source_ref “Synthetic traffic scenario” using a new idempotency key and current revision. Retrieve the record.</li><li>In a third chat, explicitly select the app, list and retrieve by title only. Report revision and evidence without modification.</li></ol></details>
 <div class="bench-diff"><b>Observed integration limitation:</b> some follow-up turns displayed a message-stream error or reported the tool unavailable. Explicit app selection restored operation. The root cause was not established. The four completed checks are not four error-free first attempts.</div>
 </div></section>
-<section class="bench-block"><div class="container"><div class="bench-heading"><div><h2>Scope and limitations</h2></div><p>One authenticated test user, one synthetic record, three conversations. Results are based on actual app execution summaries provided by the author.</p></div><div class="bench-grid"><article class="bench-panel highlight"><h3>Demonstrated</h3><ul><li>Authenticated create, append and read</li><li>Cross-conversation retrieval</li><li>Continuation with revisioned evidence and provenance</li></ul></article><article class="bench-panel"><h3>Still to validate live</h3><ul><li>Token renewal and separate-user isolation</li><li>Persistence across server restarts and hosted durability</li><li>Production readiness and client reliability</li></ul></article></div><p class="bench-note">v0.5.0-dev is a development-preview label, not a released package version. The submitted v0.4.0 release and its existing scientific benchmarks remain separate.</p><a class="btn btn-ghost" href="benchmark.html">Explore the existing causal-discovery benchmark</a></div></section>
+<section class="bench-block"><div class="container"><div class="bench-heading"><div><h2>Scope and limitations</h2></div><p>One authenticated test user, one synthetic record, three conversations. Results are based on actual app execution summaries provided by the author.</p></div><div class="bench-grid"><article class="bench-panel highlight"><h3>Demonstrated</h3><ul><li>Authenticated create, append and read</li><li>Cross-conversation retrieval</li><li>Continuation with revisioned evidence and provenance</li></ul></article><article class="bench-panel"><h3>Still to validate live</h3><ul><li>Token renewal and separate-user isolation</li><li>Persistence across server restarts and hosted durability</li><li>Production readiness and client reliability</li></ul></article></div><p class="bench-note">The separate 0.5.0-dev component is a development preview for the planned 0.5.0 release. These features are not available in the public 0.4.0 app.</p><a class="btn btn-ghost" href="benchmark.html">Explore the existing causal-discovery benchmark</a></div></section>
 </main><footer class="site-footer">
   <div class="container footer-main">
-    <div><a class="footer-brand" href="./">mira<span>.</span> <small>CAUSAL AI</small></a><p>Bringing causal intelligence to generative AI.</p></div>
-    <div class="footer-links"><span class="footer-label">Explore</span><a href="./#research">Approach</a><a href="demo.html#what-if">Industrial cooling</a><a href="investigations.html">Persistent investigations</a><a href="benchmark.html">Benchmark</a><a href="./#publications">Publications</a><a href="./#research-directions">Research directions</a><a href="./#expertise">Research background</a></div>
+    <div><a class="footer-brand" href="./">mira<span>.</span> <small>CAUSAL AI</small></a><p>Causal reasoning with generative AI.</p></div>
+    <div class="footer-links"><span class="footer-label">Explore</span><a href="https://chatgpt.com/plugins/plugin_asdk_app_6af9a62e68408191bdddfba375a1ba12">ChatGPT app</a><a href="./#releases">Versions</a><a href="./#research">Approach</a><a href="demo.html#what-if">Industrial cooling</a><a href="investigations.html">Persistent investigations</a><a href="benchmark.html">Benchmark</a><a href="./#publications">Publications</a><a href="./#research-directions">Research directions</a><a href="./#expertise">Research background</a></div>
     <div class="footer-links"><span class="footer-label">Information</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
   </div>
   <div class="container footer-bottom"><span>mira Causal AI</span><span>Research &amp; Engineering</span></div>

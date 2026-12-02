@@ -11,13 +11,13 @@
 <meta property="og:description" content="900 synthetic observations; 15 true-positive links and 3 extra links reported by mira, and a transparent comparison with ChatGPT-only descriptive analysis.">
 <meta property="og:url" content="https://ftamas77.github.io/mira-causal-ai-site/benchmark.html">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="style.css?v=20261126b">
+<link rel="stylesheet" href="style.css?v=20261202a">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head><body class="subpage"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container header-inner"><a class="brand" href="./" aria-label="mira Causal AI homepage"><span class="brand-symbol" aria-hidden="true">m<span>.</span></span><span class="brand-name">mira <small>CAUSAL AI</small></span></a><nav class="primary-nav" aria-label="Main navigation">
   <a href="./#research">Approach</a>
   <a href="./#example">Examples</a>
   <a href="benchmark.html" aria-current="page">Benchmark</a>
-  <a href="./#research-directions">Research</a>
+  <a href="./#releases">Versions</a>
   <a href="./#publications">Publications</a>
   <a href="https://github.com/FTamas77/mira-causal-ai-site/issues/new">Contact</a>
 </nav></div></header>
@@ -92,7 +92,7 @@
 <section class="bench-block" id="limits"><div class="container">
 <div class="bench-heading"><div><h2>Scope of the experiment</h2></div><p>The benchmark intentionally withheld structural equations and intervention outcomes. Both conversations explicitly declined to compute do(flow = 110) vs do(flow = 100) or recommend an optimal flow.</p></div>
 <div class="bench-grid"><div class="bench-panel"><h3>What this test demonstrates</h3><ul><li>Execution of a specialized algorithm in the mira-enabled configuration</li><li>Exact recovery of all planted temporal links in this single synthetic sample</li><li>Quantified false positives and transparent statistical provenance</li><li>Independent, useful exploratory analysis without the plugin</li></ul></div>
-<div class="bench-panel"><h3>What it does not establish</h3><ul><li>Production reliability or real-world causal validity</li><li>General accuracy on other datasets, seeds or settings</li><li>Causal effect identification or automatic SCM estimation</li><li>That other ChatGPT environments cannot run specialized scientific packages</li><li>That the public ChatGPT app has passed review</li></ul></div></div>
+<div class="bench-panel"><h3>What it does not establish</h3><ul><li>Production reliability or real-world causal validity</li><li>General accuracy on other datasets, seeds or settings</li><li>Causal effect identification or automatic SCM estimation</li><li>That other ChatGPT environments cannot run specialized scientific packages</li><li>Performance of the published public app (this run used the private backend)</li></ul></div></div>
 <p class="bench-note">At α=0.05 no multiple-testing correction was applied. Two reported same-time links (p=0.01921 and 0.04006) and one lagged vibration→flow link (p=0.004863) do not match direct edges of the synthetic DGP. No backend internal CI-test history or full orientation trace was provided.</p>
 </div></section>
 <section class="bench-block" id="evidence"><div class="container">
@@ -116,13 +116,13 @@
 </div></section>
 <section class="bench-block" id="conclusion"><div class="container"><h2>Conclusion</h2>
 <div class="bench-conclusion"><strong>The measurable benefit in this experiment:</strong> mira made formal temporal causal analysis available in ChatGPT and produced a structured statistical graph. Against a withheld synthetic DGP, it recovered all 15 planted links, with 3 false positives. <strong>The ChatGPT-only configuration still performed meaningful lagged-correlation analysis</strong>, but had no installed specialized discovery implementation. Neither configuration identified intervention effects. This is a useful one-run research result, not a proof of general product superiority.</div>
-<p class="bench-note">Pre-release, private mira v0.4.0, 19 November 2026. A multi-seed evaluation using the released public app should follow app approval.</p>
+<p class="bench-note">Private mira v0.4.0, 19 November 2026. Repeating the benchmark with the published public app and multiple seeds remains future work.</p>
 <div class="page-cta"><div><h2>Research feedback</h2><p>The reproducibility materials are public, and research collaboration is welcome.</p></div><a class="btn btn-primary" href="https://github.com/FTamas77/mira-causal-ai-site/issues/new">Open an issue</a></div>
 </div></section>
 </main><footer class="site-footer">
   <div class="container footer-main">
-    <div><a class="footer-brand" href="./">mira<span>.</span> <small>CAUSAL AI</small></a><p>Bringing causal intelligence to generative AI.</p></div>
-    <div class="footer-links"><span class="footer-label">Explore</span><a href="./#research">Approach</a><a href="demo.html#what-if">Industrial cooling</a><a href="investigations.html">Persistent investigations</a><a href="benchmark.html">Benchmark</a><a href="./#publications">Publications</a><a href="./#research-directions">Research directions</a><a href="./#expertise">Research background</a></div>
+    <div><a class="footer-brand" href="./">mira<span>.</span> <small>CAUSAL AI</small></a><p>Causal reasoning with generative AI.</p></div>
+    <div class="footer-links"><span class="footer-label">Explore</span><a href="https://chatgpt.com/plugins/plugin_asdk_app_6af9a62e68408191bdddfba375a1ba12">ChatGPT app</a><a href="./#releases">Versions</a><a href="./#research">Approach</a><a href="demo.html#what-if">Industrial cooling</a><a href="investigations.html">Persistent investigations</a><a href="benchmark.html">Benchmark</a><a href="./#publications">Publications</a><a href="./#research-directions">Research directions</a><a href="./#expertise">Research background</a></div>
     <div class="footer-links"><span class="footer-label">Information</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
   </div>
   <div class="container footer-bottom"><span>mira Causal AI</span><span>Research &amp; Engineering</span></div>
