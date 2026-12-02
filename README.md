@@ -6,7 +6,7 @@ The website introduces an independent research project exploring how causal meth
 
 ChatGPT app: https://chatgpt.com/plugins/plugin_asdk_app_6af9a62e68408191bdddfba375a1ba12
 
-- Current public release: 0.4.0 (published 1 December 2026).
+- Current public release: 0.4.0 (approved 1 December 2026; publication initiated).
 - Planned next release: 0.5.0; experimental features are available in the separate 0.5.0-dev component only. No release date is set.
 
 ## Visitor journey
